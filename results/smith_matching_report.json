@@ -1,0 +1,12 @@
+{
+  "system": "Microwave & RF Smith Chart Impedance Matching & S-Parameter Analyzer",
+  "center_frequency_ghz": 2.45,
+  "load_impedance_ohm": "18.5 - j26.0",
+  "series_inductor_nh": 3.257,
+  "shunt_capacitor_pf": 1.695,
+  "unmatched_s11_db": -5.08,
+  "unmatched_vswr": 3.52,
+  "matched_s11_db": -240.0,
+  "matched_vswr": 1.0,
+  "bandwidth_10db_mhz": 1025.0
+}
