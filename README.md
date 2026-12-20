@@ -4,3 +4,11 @@ An industrial-grade **Microwave & RF Circuit Engineering Suite** in **Python & N
 
 ## Smith Chart & 2-Port S-Parameter Network Analyzer Dashboard
 ![Smith Chart Dashboard](results/smith_chart_s_param_dashboard.png)
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
